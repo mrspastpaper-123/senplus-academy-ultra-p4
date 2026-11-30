@@ -77,7 +77,9 @@ const subjects = [
   { name: "科學", note: "探索、觀察與實驗", icon: Microscope, colour: "green" },
 ];
 
-const enabledMathsUnits = new Set(["4N1", "4N2", "4N3", "4N4", "4N5","4N6","4N7","4N8","4N9","4N10","4A1", "4A2", "4M1", "4M2","4M3", "4M4", "4S1", "4S2","4S3","4D1","4D2"]);
+const enabledMathsUnits = new Set(["4N1", "4N2", "4N3", "4N4", "4N5","4N6","4N7","4N8","4N9","4N10","4A1", "4A2", "4M1", "4M2","4M3", "4M4", "4S1", "4S2","4S3","4D1","4D2",
+  "P4M01", "P4M02", "P4M03", "P4M04", "P4M05", "P4M06", "P4M07", "P4M08", "P4M09", "P4M10", "P4M11", "P4M12", "P4M13", "P4M14", "P4M15", "P4M16", "P4M17", "P4M18", "P4M19", "P4M20", "P4M21", "P4M22", "P4M23", "P4M24", "P4M25", "P4M26", "P4M27", "P4M28", "P4M29", "P4M30", "P4M31", "P4M32", "P4M33", "P4M34", "P4M35", "P4M36",
+]);
 
 type Profile = { id: string; display_name: string | null; role: string; grade: string | null; login_allowed: boolean; approved_at?: string | null };
 type MathsUnit = { id: number; domain_id: number; code: string; title_zh: string; title_en: string | null; difficulty: number; curriculum_domains: { title_zh: string; code: string } | null };
